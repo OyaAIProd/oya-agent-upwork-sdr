@@ -125,7 +125,9 @@
       "skill_type": "sandbox",
       "category": "general",
       "catalog_type": "addon",
-      "config": {}
+      "config": {
+        "GOOGLE_SHEETS_CREDENTIALS_JSON": "${GOOGLE_SHEETS_GATEWAY_CREDENTIALS}"
+      }
     },
     {
       "skill_id": "memory",
@@ -181,7 +183,7 @@
     },
     {
       "platform": "linkedin-messaging",
-      "name": "LinkedIn Messages \u2014 Connected",
+      "name": "LinkedIn Messages \u2014 AI Connector",
       "is_active": true
     },
     {
